@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New Year Gift 2027</title>
+<style>
+body{margin:0;background:linear-gradient(135deg,#071b55,#a00058,#ff8b20);font-family:Arial,sans-serif;color:white;text-align:center;padding:20px}
+.card{max-width:420px;margin:30px auto;background:#ffffff20;padding:25px;border-radius:22px;box-shadow:0 5px 25px #0005}
+h1{color:#ffe36b}
+.gift{font-size:75px}
+button{padding:13px 22px;border:0;border-radius:12px;margin:7px;font-size:17px;font-weight:bold;cursor:pointer}
+.network{background:white;color:#222}
+.plan{display:block;width:100%;background:#ffdc62;color:#333}
+#result{margin-top:20px;font-size:19px}
+small{color:#ffe5bc}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="gift">🎁</div>
+<h1>Happy New Year 2027</h1>
+<h2>ਨਵਾਂ ਸਾਲ ਮੁਬਾਰਕ ਜੀ ❤️</h2>
+<p>ਆਪਣਾ ਨੈੱਟਵਰਕ ਚੁਣੋ</p>
+<button class="network" onclick="select('Jio')">Jio</button>
+<button class="network" onclick="select('Airtel')">Airtel</button>
+<button class="network" onclick="select('Vi')">Vi</button>
+<h3 id="network">Jio Gift Plans</h3>
+<button class="plan" onclick="gift(199)">₹199  Gift</button>
+<button class="plan" onclick="gift(299)">₹299  Gift</button>
+<button class="plan" onclick="gift(599)">₹599  Gift</button>
+<div id="result"></div>
+<br>
+<button style="background:#25D366;color:white"
+onclick="share()">WhatsApp Share 📲</button>
+<p><small>Eh Recharge Sirf Shere Karan Wale Nu Hi Milna।</small></p>
+</div>
+<script>
+let carrier="Jio";
+function select(n){
+carrier=n;
+document.getElementById("network").innerText=n+" Gift Plans";
+document.getElementById("result").innerHTML="";
+}
+function gift(amount){
+document.getElementById("result").innerHTML=
+"🎉 Demo Gift Selected!<br>"+carrier+" ₹"+amount+
+"<br><small> Recharge Sucessful।</small>";
+}
+function share(){
+let msg="🎁 Happy New Year 2027! Recharge Gift Website";
+window.open("https://wa.me/?text="+encodeURIComponent(msg));
+}
+</script>
+</body>
+</html>
