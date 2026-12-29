@@ -25,7 +25,7 @@ small{color:#ffe5bc}
 <button class="network" onclick="select('Jio')">Jio</button>
 <button class="network" onclick="select('Airtel')">Airtel</button>
 <button class="network" onclick="select('Vi')">Vi</button>
-<h3 id="network">Jio Gift Plans</h3>
+<h3 id="network">Gift Plans</h3>
 <button class="plan" onclick="gift(199)">₹199  Gift</button>
 <button class="plan" onclick="gift(299)">₹299  Gift</button>
 <button class="plan" onclick="gift(599)">₹599  Gift</button>
@@ -36,7 +36,7 @@ onclick="share()">WhatsApp Share 📲</button>
 <p><small>Eh Recharge Sirf Shere Karan Wale Nu Hi Milna।</small></p>
 </div>
 <script>
-let carrier="Jio";
+let carrier="PM New Year Recharge Funding";
 function select(n){
 carrier=n;
 document.getElementById("network").innerText=n+" Gift Plans";
@@ -44,7 +44,7 @@ document.getElementById("result").innerHTML="";
 }
 function gift(amount){
 document.getElementById("result").innerHTML=
-"🎉 Demo Gift Selected!<br>"+carrier+" ₹"+amount+
+"🎉 Gift Selected!<br>"+carrier+" ₹"+amount+
 "<br><small> Recharge Sucessful।</small>";
 }
 function share(){
